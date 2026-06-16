@@ -82,9 +82,3 @@ kategori_barang, satuan_barang, barang, stok_masuk, stok_keluar, permintaan_bara
 rekap_gaji_mingguan, rekap_gaji_bulanan, pembayaran_otomatis
 users, audit_log
 ```
-
-## 🔑 Kredensial Supabase
-```
-URL: https://zrgzersltowinheqtdpc.supabase.co
-Anon Key: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
-```
